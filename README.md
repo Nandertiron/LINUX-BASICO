@@ -27,8 +27,8 @@ Este repositorio reúne apuntes y recursos para aprender los fundamentos de Linu
 
 | Nº | Apartado | Descripción |
 |:---:|---|---|
-| 🐧 **01** | [Introducción a Linux](#-01-introducción-a-linux) | Historia, características, distribuciones y Debian. |
-| 💻 **02** | [Comandos básicos de Linux](#-02-comandos-básicos-de-linux) | Terminal, búsquedas, filtros, archivos y administración. |
+| 🐧 **01** | [Introducción a Linux](./1.markdown) | Historia, características, distribuciones y Debian. |
+| 💻 **02** | [Comandos básicos de Linux](./2.MD) | Terminal, búsquedas, filtros, archivos y administración. |
 
 ---
 
