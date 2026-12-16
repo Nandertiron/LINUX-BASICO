@@ -1,0 +1,70 @@
+
+---
+
+# 📚 Bibliografía y fuentes de información
+
+Para realizar este trabajo he utilizado documentación técnica, manuales oficiales y recursos de consulta relacionados con GNU/Linux, Debian y las herramientas empleadas durante las prácticas.
+
+Las siguientes fuentes me han servido para consultar comandos, comprender su funcionamiento, resolver dudas y ampliar los conocimientos sobre administración de sistemas.
+
+### 🐧 Debian y GNU/Linux
+
+- [Debian - Documentación oficial](https://www.debian.org/doc/)  
+  Documentación sobre la instalación, configuración y administración del sistema Debian.
+
+- [Debian Administrator's Handbook](https://www.debian.org/doc/manuals/debian-handbook/)  
+  Manual de administración de Debian. Consulta sobre usuarios, permisos, paquetes, repositorios y mantenimiento del sistema.
+
+- [Debian Wiki](https://wiki.debian.org/)  
+  Información técnica y guías sobre configuración y administración de Debian.
+
+### 💻 Comandos y terminal Linux
+
+- [GNU Bash Reference Manual](https://www.gnu.org/software/bash/manual/bash.html)  
+  Manual del intérprete de comandos Bash, variables, alias, scripts y configuración del entorno.
+
+- [GNU Coreutils](https://www.gnu.org/software/coreutils/manual/coreutils.html)  
+  Documentación de comandos básicos para trabajar con archivos, directorios, permisos y el sistema.
+
+- [GNU Grep](https://www.gnu.org/software/grep/manual/grep.html)  
+  Documentación del comando `grep`, utilizado para buscar palabras y patrones dentro de archivos.
+
+- [GNU Findutils](https://www.gnu.org/software/findutils/manual/html_mono/find.html)  
+  Manual del comando `find` para localizar archivos y directorios.
+
+- [GNU Wget](https://www.gnu.org/software/wget/manual/wget.html)  
+  Documentación de la herramienta `wget`, utilizada para descargar archivos desde Internet.
+
+- [Linux Man Pages](https://man7.org/linux/man-pages/)  
+  Manuales de referencia de comandos, funciones y herramientas de Linux.
+
+### 🌐 Servidores web y servicios
+
+- [Apache HTTP Server - Documentación oficial](https://httpd.apache.org/docs/2.4/)  
+  Documentación sobre instalación, configuración y administración del servidor web Apache.
+
+- [Apache HTTP Server - Getting Started](https://httpd.apache.org/docs/2.4/getting-started.html)  
+  Guía introductoria sobre servidores web, páginas, directorios y configuración.
+
+### 📦 Programas y repositorios externos
+
+- [Brave - Instalación en Linux](https://brave.com/es/linux/)  
+  Instrucciones oficiales para instalar el navegador Brave en Debian y otras distribuciones Linux.
+
+- [curl - Página oficial](https://curl.se/)  
+  Información y documentación de la herramienta `curl`, utilizada para transferir archivos y obtener información desde direcciones web.
+
+### 📝 Material de clase y elaboración propia
+
+- Apuntes y documentación proporcionados por el profesor durante el curso.
+- Enunciados de las actividades y ejercicios prácticos.
+- Pruebas realizadas directamente en una máquina virtual Debian.
+- Comprobación de comandos, scripts, permisos, servicios y repositorios mediante la terminal.
+
+---
+
+**Fecha de consulta de las fuentes:** diciembre de 2026.
+
+**Autor del trabajo:** Fernando Jesús Salas Curiel.
+
+**Repositorio del proyecto:** [GitHub - Nandertiron](https://github.com/Nandertiron)
